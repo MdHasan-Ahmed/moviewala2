@@ -1,0 +1,71 @@
+.bebas{
+  font-family:"Bebas Neue", sans-serif;
+}
+
+.anton{
+  font-family: "Anton", sans-serif;
+}
+
+.inter{
+  font-family: "Inter", sans-serif;
+}
+
+@keyframes smoothBounce {
+  0%{
+    transform: translateY(-40px);
+  }
+
+  50%{
+    transform: translateY(0);
+  }
+
+  100%{
+    transform: translateY(-40px);
+  }
+}
+
+.bounce{
+  transform: translateY(-40px);
+  animation: smoothBounce 2.5s ease-in-out infinite;
+}
+
+.delay1{
+  animation-delay: .5s;
+}
+.delay2{
+  animation-delay: 1s;
+}
+.delay3{
+  animation-delay: 1.5s;
+}
+
+@keyframes scaling{
+  0%{
+    transform: scale(1);
+  }
+
+  50%{
+    transform: scale(1.1);
+  }
+
+  100%{
+    transform: scale(1);
+  }
+}
+
+.scales{
+  display: inline-block;
+  animation: scaling 2.5s ease-in-out infinite;
+}
+
+.shadow-text{
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+.drop-shadow{
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+.hover-scale{
+  
+}
